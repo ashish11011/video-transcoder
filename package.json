@@ -1,0 +1,24 @@
+{
+  "name": "video-transcode",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsc-watch --onSuccess 'node dist/index.js'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@aws-sdk/client-ecs": "^3.1029.0",
+    "@aws-sdk/client-sqs": "^3.1029.0",
+    "@types/aws-lambda": "^8.10.161",
+    "@types/node": "^25.6.0",
+    "aws-lambda": "^1.0.7",
+    "dotenv": "^17.4.1",
+    "i": "^0.3.7",
+    "npm": "^11.12.1",
+    "tsc-watch": "^7.2.0"
+  }
+}
